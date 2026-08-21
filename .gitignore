@@ -22,6 +22,8 @@ keys/*.json
 
 # Environment
 .env
+etl-airbnb/.airflow/
+.airflow-venv/
 
 # OS
 .DS_Store
